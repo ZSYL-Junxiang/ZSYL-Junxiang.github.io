@@ -1,0 +1,6 @@
+title: My Simple Blog
+description: A minimalist blog hosted on GitHub Pages
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://ZSYL-Junxiang.github.io" # the base hostname & protocol for your site
+markdown: kramdown
+theme: minima # Optional: use a theme, but we'll build custom layouts for simplicity and control.
